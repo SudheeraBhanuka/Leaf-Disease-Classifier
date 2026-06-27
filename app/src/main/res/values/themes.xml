@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. We use Jetpack Compose for UI,
+         so this is a minimal theme just for the window/status bar. -->
+    <style name="Theme.LeafDiseaseClassifier" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1B5E20</item>
+        <item name="android:navigationBarColor">#1B5E20</item>
+    </style>
+</resources>
